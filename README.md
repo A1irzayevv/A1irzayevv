@@ -1,8 +1,41 @@
-# 💫 About Me:
-<br>🎓 Information Security Student | 🛡️ Junior Cybersecurity Analyst | 🔍 Blue Team Specialist<br><br>I'm passionate about securing digital infrastructures and protecting critical assets from cyber threats. My journey in cybersecurity focuses on blue team strategies, digital forensics, and incident response, blending theoretical knowledge with hands-on experience.<br><br>I thrive on analyzing threats, fortifying systems, and solving complex problems with innovative solutions. With experience in SOC operations, forensic analysis, and penetration testing, I aim to make a tangible impact in the cybersecurity world.<br><br><br>🔧 Skills & Tools<br><br>🛠️ Core Competencies:<br>Incident Response & Digital Forensics: Proficient with tools like Volatility, YARA, oletools, and Splunk.<br>SOC Operations: Hands-on experience with SIEM tools like Snort, Zeek, and FortiGate firewalls.<br>Vulnerability Analysis: Adept at assessing systems using tools like Nessus and Metasploit.<br>Programming & Scripting: Shell scripting and Python for automation and custom tools.<br>Networking Fundamentals: Strong knowledge of network traffic analysis and security principles.<br><br>🖥️ Hands-On Platforms:<br>TryHackMe<br>LetsDefend<br><br>🌱 Current Focus<br>Running a forensic home lab to explore and analyze HDDs, ram dumps and digital artifacts.<br>Enhancing expertise in Splunk for parsing and analyzing large-scale log data.<br>🌟 Achievements<br>Interned at Cyber Security Service of Azerbaijan, focusing on Blue team.<br>
+# Uzeyir Alirzayev
 
+Cybersecurity and AI graduate (MSc, Distinction, University of Sheffield) with a blue team and digital forensics focus.
 
-## 🌐 Socials:
+## About
+
+I work on defensive security: incident response, forensics and threat analysis. My MSc dissertation, supervised by Prof. John Clark, models data remanence as a history-dependent noisy channel and builds a framework for recovering overwritten digital data.
+
+Before and during my studies I worked as a Junior Cybersecurity Analyst at VTB Bank Azerbaijan, mentored at the Azerbaijan Cybersecurity Center, and interned at the Cyber Security Service of Azerbaijan on the blue team side.
+
+## Experience
+
+- **Junior Cybersecurity Analyst**, VTB Bank Azerbaijan
+- **Cybersecurity Mentor**, Azerbaijan Cybersecurity Center (ACC)
+- **Intern (Blue Team)**, Cyber Security Service of Azerbaijan
+
+## Education and Certifications
+
+- **MSc Cybersecurity and Artificial Intelligence**, University of Sheffield (Distinction)
+- **BSc**, ASOIU SABAH Honours Group
+- **Holberton School**, C and Python
+- **eCDFP**, eLearnSecurity Certified Digital Forensics Professional
+
+## Skills
+
+- **Forensics and IR:** Volatility, YARA, oletools, Splunk
+- **Network and SOC:** Snort, Zeek, FortiGate, log analysis in Splunk
+- **Vulnerability assessment:** Nessus, Metasploit
+- **Scripting:** Python, Bash, PowerShell, C
+
+## Currently
+
+- Running a home forensics lab: HDD analysis, RAM dumps, artifact recovery
+- Researching data remanence and overwritten-data recovery
+- Deepening Splunk skills for large-scale log analysis
+- Practicing on TryHackMe, LetsDefend and CTFs
+
+## Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/uzeyir-alirzayev-real) 
 
 # 💻 Tech Stack:
